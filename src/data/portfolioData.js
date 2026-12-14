@@ -30,6 +30,22 @@ export const projectCategories = [
 
 export const projects = [
   {
+    id: "colocke",
+    title: "colocke",
+    category: "Experimental",
+    subCategory: "Adaptive Market Structure Trading Bot",
+    year: "2026",
+    client: "Peaceorc Lab",
+    tagline: "Automated Binance USDⓈ-M Futures trading bot powered by Adaptive Market Structure V4.4 with real-time 1s WebSocket telemetry, Exchange-Side Stop Loss, and Discord integration",
+    accentColor: "#38bdf8", // Cyan / Electric Blue
+    image: "/projects/colocke.jpg",
+    metrics: "1s WS Live ROI Stream",
+    description: "An automated Binance USDⓈ-M Futures trading platform executing multi-timeframe Adaptive Market Structure V4.4 strategies over real-time WebSocket streams, featuring Exchange-Side Stop Loss protection, Testnet mode, dynamic parameter controls, and Discord bot monitoring.",
+    techStack: ["Binance Futures API", "WebSockets", "Discord Bot", "React", "Google Auth", "Tailwind CSS", "PWA"],
+    liveUrl: "https://colocke.peaceorc.web.id",
+    featured: true,
+  },
+  {
     id: "peaceamp",
     title: "PeaceAmp",
     category: "Experimental",
